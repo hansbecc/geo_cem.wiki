@@ -24,3 +24,23 @@ $ docker-compose stop
 ```bash
 $ docker inspect ID_X | grep IPAddress.
 $ telnet ip_x port_x
+```
+
+### With recent versions of Docker you can see the space used with:
+```bash
+$ docker system df
+# and prune it with:
+$ docker system prune
+```
+
+The above command combines the prune command that exists for volumes, containers, networks and images:
+```bash
+$ docker volume prune
+
+$ docker container prune
+
+$ docker image prune
+
+$ docker network prune
+```
+All of these have a --help option.
