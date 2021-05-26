@@ -25,7 +25,10 @@ $ docker-compose stop
 $ docker inspect ID_X | grep IPAddress.
 $ telnet ip_x port_x
 ```
-
+### Remove container
+```bash
+$ docker rm ID_container
+```
 ### With recent versions of Docker you can see the space used with:
 ```bash
 $ docker system df
