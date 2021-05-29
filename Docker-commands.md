@@ -25,7 +25,7 @@ sudo mv /var/lib/docker /var/lib/docker.old
 This is just a sanity check to see that everything is ok and docker daemon will effectively use the new location for its data.
 #### 5. Restart the docker daemon
 ```bash
-sudo service docker start
+sudo systemctl start docker
 ```
 #### 6. Test
 
